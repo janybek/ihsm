@@ -136,7 +136,7 @@
       contCards() + '</div>' +
       '<div class="h2" id="subjects"><b>' + s('subjects') + '</b><span class="sub2">' + s('subjectsSub') + '</span></div>' +
       '<div class="subjects">' + subjects() + '</div>' +
-      '<p class="note foot">IHSM trainers made by Sultanov Zhanybek for the students</p>' +
+      '<p class="note foot">Created by Zhanybek Sultanov for IHSM students</p>' +
       '</main>';
   }
 
