@@ -11,7 +11,7 @@
       title: 'IHSM Тренажёр', tagline: 'учебные практикумы', menu: 'МЕНЮ', home: 'Главная', schedule: 'Расписание', teachers: 'Преподаватели',
       soon: 'скоро', offline: 'Работает без интернета', offlineSub: 'Можно открыть на любом компьютере в аудитории',
       morning: 'Доброе утро,', day: 'Добрый день,', evening: 'Добрый вечер,', student: 'студент',
-      searchPh: 'Найти тренажёр', news: 'Что нового', subjectsN: 'предмета', trainersN: 'тренажёров и заданий', openedN: 'открыто вами',
+      searchPh: 'Найти тренажёр', news: 'Что нового', subjectsN: ['предмет', 'предмета', 'предметов'], trainersN: 'тренажёров и заданий', openedN: 'открыто вами',
       time: 'Время занятий', week: 'за неделю', emptyWeek: 'Пока пусто — откройте любой тренажёр',
       cont: 'Продолжить', contSub: 'Тренажёры, которые вы открывали последними', allSubjects: 'Все предметы',
       start: 'С чего начать?', startSub: 'Найдите тему занятия — например, «ЭКГ» или «Грам»', topicPh: 'Название темы', find: 'Найти',
@@ -168,6 +168,13 @@
       '<a href="#" id="bnSearch">' + lu('search') + '<span>' + s('bnSearch') + '</span></a>' +
       '<span aria-disabled="true">' + lu('calendar-days') + '<span>' + s('bnSchedule') + '</span></span>' +
       '<span aria-disabled="true">' + lu('log-in') + '<span>' + s('bnLogin') + '</span></span></nav>';
+  }
+
+  // Русские формы числа: [1, 2–4, 5+]; английская строка возвращается как есть.
+  function plural(n, f) {
+    if (typeof f === 'string') return f;
+    var a = n % 10, b = n % 100;
+    return f[a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2];
   }
 
   function render() {

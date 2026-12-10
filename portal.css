@@ -109,16 +109,16 @@ a.it:hover { color: var(--ih-ink); background: #EEF1F5; }
 .cont-card .m .lu { width: 14px; height: 14px; color: var(--ih-orange); }
 .cont-card .go { color: #0EA371; font-weight: 700; }
 
-.subjects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.subject-card { background: #fff; border: 1px solid var(--ih-line); border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 8px;
+.subjects { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.subject-card { background: #fff; border: 1px solid var(--ih-line); border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 8px;
   position: relative; overflow: hidden; transition: transform .15s, box-shadow .15s; }
 .subject-card:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(20, 30, 50, .08); }
 .subject-card::before { content: ""; position: absolute; right: -34px; top: -34px; width: 120px; height: 120px; border-radius: 34px; background: var(--p); }
 .subject-card > * { position: relative; }
 .subject-card .fx { width: 52px; height: 52px; }
-.subject-card .n { font-size: 22px; font-weight: 500; }
+.subject-card .n { font-size: 17.5px; font-weight: 500; }
 .subject-card .d { color: var(--ih-soft); min-height: 40px; font-size: 13px; }
-.subject-card .meta { display: flex; gap: 8px; color: #4B5563; font-size: 12px; border-top: 1px dashed var(--ih-line); padding-top: 10px; align-items: center; }
+.subject-card .meta { margin-top: auto; display: flex; gap: 8px; color: #4B5563; font-size: 12px; border-top: 1px dashed var(--ih-line); padding-top: 10px; align-items: center; }
 .subject-card .meta .lu { width: 15px; height: 15px; color: var(--c); }
 .subject-card .go { background: var(--c); color: #fff; border-radius: 12px; padding: 9px; text-align: center; font-weight: 700; }
 .note { color: var(--ih-soft); font-size: 12px; margin: 26px 0 0; }
